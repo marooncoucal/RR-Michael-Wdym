@@ -1,0 +1,148 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  background-color: black;
+  color: white;
+
+  /* @media (prefers-color-scheme: dark) {
+    color-scheme: dark;
+  } */
+}
+
+@theme {
+  --font-lato: "Lato", "serif";
+  --font-yf-ecto: "YFFRARE-Ecto", "serif";
+  --font-yf-hyper: "YFFRARE-Hyper", "serif";
+  --font-yf-giga: "YFFRARE-Giga", "serif";
+
+  --color-esc-pink: #FF1468;
+  --color-esc-yellow: #FFCC01;
+  --color-esc-violet: #9381FF;
+  --color-esc-green: #B1FA63;
+  --color-esc-darkGreen: #73C025;
+}
+
+@layer components {
+  .flex-center{
+    @apply flex items-center justify-center
+  }
+  .h1-ar{
+    @apply text-[48px] leading-[49px] md:text-[55px] md:leading-[57px] lg:text-[75px] lg:leading-[77px] tracking-wider font-yf-ecto font-bold
+  }
+  .h3-ar{
+    @apply font-yf-giga font-medium text-[22px] leading-[24px] tracking-wider
+  }
+  .text-bold-ar{
+    @apply text-[26px] leading-[30px] font-extrabold
+  }
+  .text-main-ar{
+    @apply font-semibold text-base md:text-lg
+  }
+  .text-quote-ar{
+    @apply font-medium text-[24px] leading-[30px] text-center italic w-full
+  }
+}
+
+
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/Lato-Light.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/Lato-LightItalic.woff") format("woff");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/Lato-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/Lato-Italic.woff") format("woff");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/Lato-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/Lato-MediumItalic.woff") format("woff");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/Lato-Semibold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/Lato-SemiboldItalic.woff") format("woff");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/Lato-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lato";
+  src: url("/fonts/Lato-BoldItalic.woff") format("woff");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "YFFRARE-Hyper";
+  src: url("/fonts/YFFRARETRIAL-HyperRegular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YFFRARE-Hyper";
+  src: url("/fonts/YFFRARETRIAL-HyperMedium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YFFRARE-Giga";
+  src: url("/fonts/YFFRARETRIAL-GigaMedium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "YFFRARE-Ecto";
+  src: url("/fonts/YFFRARETRIAL-EctoBold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

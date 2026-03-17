@@ -1,0 +1,11 @@
+npm i @react-three/drei
+
+npm i @react-three/fiber
+
+npm i three
+
+vite.config
+export default defineConfig({
+  plugins: [tailwindcss(), reactRouter(), tsconfigPaths()],
+  base: '/'
+});
